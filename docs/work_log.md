@@ -9,14 +9,14 @@ Create the PocketCAM rebuild project scaffold and implement the main reproducibl
 - Project scaffold, source package, tests, and docs.
 
 ### Commands run
-- `python3 -m venv /home/yuhao/.openclaw/workspace/.venvs/pocketcam`
-- `/home/yuhao/.openclaw/workspace/.venvs/pocketcam/bin/python -m pip install -e /mnt/d/AI+CADCAM/pocketcam-rebuild`
-- `/home/yuhao/.openclaw/workspace/.venvs/pocketcam/bin/python -m pip install pytest`
-- `/home/yuhao/.openclaw/workspace/.venvs/pocketcam/bin/python -m pytest`
-- `/home/yuhao/.openclaw/workspace/.venvs/pocketcam/bin/python -m pocketcam run --student-id 50045048 --out runs/50045048`
-- `/home/yuhao/.openclaw/workspace/.venvs/pocketcam/bin/python -m pocketcam validate --run runs/50045048`
-- `/home/yuhao/.openclaw/workspace/.venvs/pocketcam/bin/python -m pocketcam batch --mode variants9 --out runs/batch_variants9`
-- `/home/yuhao/.openclaw/workspace/.venvs/pocketcam/bin/python -m pocketcam batch --mode suffix100 --out runs/batch_suffix100`
+- `python3 -m venv <venv>`
+- `python -m pip install -e .`
+- `python -m pip install pytest`
+- `python -m pytest`
+- `python -m pocketcam run --student-id 50045048 --out runs/50045048`
+- `python -m pocketcam validate --run runs/50045048`
+- `python -m pocketcam batch --mode variants9 --out runs/batch_variants9`
+- `python -m pocketcam batch --mode suffix100 --out runs/batch_suffix100`
 
 ### Validation result
 - Unit tests passed: 11 passed.
@@ -40,4 +40,4 @@ Create the PocketCAM rebuild project scaffold and implement the main reproducibl
 - `runs/batch_suffix100/summary.csv`
 
 ### Open engineering issues
-- The virtual environment is stored at `/home/yuhao/.openclaw/workspace/.venvs/pocketcam` because creating it on the Windows-mounted D drive was too slow.
+- Use any local virtual environment outside generated output directories.
