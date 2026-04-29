@@ -1,0 +1,2 @@
+"""Geometry generation and validation."""
+
